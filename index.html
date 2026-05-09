@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+</head>
+
+<body>
+
+  <!-- ░░ NAVBAR ░░ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo"><span class="logo-dot">Portfolio.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#learning" class="nav-link">Learning</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ░░ HERO ░░ -->
+  <section class="hero" id="home">
+    <div class="hero-bg-text">PORTFOLIO</div>
+    <div class="hero-inner">
+
+      <div class="hero-left reveal">
+        <p class="hero-eyebrow">Hello, I'm</p>
+        <h1 class="hero-name">Shikha<br /><em>kumari</em></h1>
+        <p class="hero-tagline">i'm a Full stack developer&amp; Creative Technologist crafting elegant digital
+          experiences.</p>
+        <div class="hero-cta-row">
+          <a href="#contact" class="btn btn-primary">Get in Touch</a>
+          <a href="#about" class="btn btn-ghost">Learn More</a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://github.com/shikha9241/" target="_blank" aria-label="GitHub" class="social-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 2C6.477 2 2 6.484 2 12.021c0 4.428 2.865 8.185 6.839 9.504.5.092.682-.217.682-.482 0-.237-.009-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.021C22 6.484 17.522 2 12 2z" />
+            </svg>
+          </a>
+          <a href="https://linkedin.com/shikha-kumari-04a1463b3?" target="_blank" aria-label="LinkedIn"
+            class="social-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+            </svg>
+          </a>
+          <a href="https://instagram.com" target="_blank" aria-label="Instagram" class="social-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+            </svg>
+          </a>
+          <a href="https://wa.me/9241727041" target="_blank" aria-label="WhatsApp" class="social-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-right reveal reveal-delay-1">
+        <div class="profile-frame">
+          <div class="profile-frame-deco deco-tl"></div>
+          <div class="profile-frame-deco deco-br"></div>
+          <div class="profile-img-wrap">
+            <img src="photo.jpg" alt="shikha"
+              style="width:100%; height:auto; border-radius:10px; object-fit:cover;">
+          </div>
+          <div class="profile-badge">Available for Hire</div>
+        </div>
+      </div>
+
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ░░ ABOUT ░░ -->
+  <section class="section about-section" id="about">
+    <div class="section-inner two-col">
+
+      <div class="about-left reveal">
+        <div class="about-img-wrap">
+          <div class="about-img-bg"></div>
+          <div class="about-img-block">
+            <svg viewBox="0 0 260 320" fill="none" xmlns="http://www.w3.org/2000/svg" class="about-illustration">
+              <rect x="20" y="20" width="220" height="280" rx="4" fill="var(--surface)" stroke="var(--gold)"
+                stroke-width="1" opacity="0.5" />
+              <circle cx="130" cy="110" r="55" fill="var(--gold)" opacity="0.12" />
+              <circle cx="130" cy="110" r="38" fill="var(--gold)" opacity="0.18" />
+              <circle cx="130" cy="110" r="22" fill="var(--gold)" opacity="0.3" />
+              <text x="130" y="200" text-anchor="middle" fill="var(--text-muted)" font-size="10"
+                font-family="DM Sans">Replace with</text>
+              <text x="130" y="216" text-anchor="middle" fill="var(--text-muted)" font-size="10"
+                font-family="DM Sans">your illustration</text>
+              <line x1="40" y1="250" x2="220" y2="250" stroke="var(--gold)" stroke-width="0.5" opacity="0.4" />
+              <line x1="40" y1="265" x2="170" y2="265" stroke="var(--gold)" stroke-width="0.5" opacity="0.3" />
+              <line x1="40" y1="280" x2="130" y2="280" stroke="var(--gold)" stroke-width="0.5" opacity="0.2" />
+            </svg>
+          </div>
+          <div class="about-exp-badge"><span class="badge-num"></span><span class="badge-label"><br />Fresers</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-right reveal reveal-delay-1">
+        <p class="section-eyebrow">Who I Am</p>
+        <h2 class="section-title">Passionate Developer.<br /><em>Problem Solver.</em></h2>
+        <p class="about-text">I'm a full-stack developer with a love for building products that live at the intersection
+          of design and engineering. I care deeply about writing clean, maintainable code and creating experiences that
+          feel intuitive and human.</p>
+        <p class="about-text">My journey started with curiosity — tinkering with HTML in a browser and wondering how
+          things work. Today, I build web applications, explore machine learning, and continuously push the edges of
+          what I know.</p>
+        <div class="about-highlights">
+          <div class="highlight-item">
+            <span class="highlight-icon">🎯</span>
+            <div>
+              <strong>Goal</strong>
+              <p>Build scalable products that solve real-world problems.</p>
+            </div>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-icon">💡</span>
+            <div>
+              <strong>Interests</strong>
+              <p>AI, Open Source, UI/UX Design, Competitive Programming.</p>
+            </div>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-icon">📍</span>
+            <div>
+              <strong>Location</strong>
+              <p>Delhi, India — Open to Remote &amp; On-site Opportunities.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ░░ SKILLS ░░ -->
+  <section class="section skills-section" id="skills">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">What I Know</p>
+        <h2 class="section-title">Skills &amp; <em>Expertise</em></h2>
+      </div>
+      <div class="two-col skills-grid">
+
+        <div class="skills-categories reveal">
+          <div class="skill-category active" data-tab="frontend">
+            <div class="cat-icon">⚡</div>
+            <div>
+              <h4>Frontend</h4>
+              <p>Building pixel-perfect UIs</p>
+            </div>
+          </div>
+          <div class="skill-category" data-tab="backend">
+            <div class="cat-icon">🛠️</div>
+            <div>
+              <h4>Backend</h4>
+              <p>APIs &amp; server-side logic</p>
+            </div>
+          </div>
+          <div class="skill-category" data-tab="tools">
+            <div class="cat-icon">🔧</div>
+            <div>
+              <h4>Tools &amp; DevOps</h4>
+              <p>Workflow &amp; deployment</p>
+            </div>
+          </div>
+          <div class="skill-category" data-tab="ai">
+            <div class="cat-icon">🤖</div>
+            <div>
+              <h4>AI / ML</h4>
+              <p>Models &amp; data pipelines</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills-bars reveal reveal-delay-1">
+          <div class="skill-tab" id="tab-frontend">
+            <div class="skill-bar-item" data-pct="90"><span>HTML / CSS</span>
+              <div class="bar-track">
+                <div class="bar-fill"></div>
+              </div><em>95%</em>
+            </div>
+            <div class="skill-bar-item" data-pct="85"><span>JavaScript</span>
+              <div class="bar-track">
+                <div class="bar-fill"></div>
+              </div><em>90%</em>
+            </div>
+            <div class="skill-bar-item" data-pct="80"><span>React.js</span>
+              <div class="bar-track">
+                <div class="bar-fill"></div>
+              </div><em>80%</em>
+            </div>
+            <div class="skill-bar-item" data-pct="75"><span>Tailwind CSS</span>
+              <div class="bar-track">
+                <div class="bar-fill"></div>
+              </div><em>75%</em>
+            </div>
+          </div>
+          <div class="skill-tab hidden" id="tab-backend">
+            <div class="skill-bar-item" data-pct="80"><span>Node.js</span>
+              <div class="bar-track">
+                <div class="bar-fill"></div>
+              </div><em>80%</em>
+            </div>
+            <div class="skill-bar-item" data-pct="75"><span>Express.js</span>
+              <div class="bar-track">
+                <div class="bar-fill"></div>
+              </div><em>75%</em>
+            </div>
+            <div class="skill-bar-item" data-pct="70"><span>Python</span>
+              <div class="bar-track">
+                <div class="bar-fill"></div>
+              </div><em>70%</em>
+            </div>
+          </div>
+          <div class="skill-tab hidden" id="tab-tools">
+            <div class="skill-bar-item" data-pct="85"><span>Git / GitHub</span>
+              <div class="bar-track">
+                <div class="bar-fill"></div>
+              </div><em>85%</em>
+            </div>
+            <div class="skill-bar-item" data-pct="70"><span>Docker</span>
+              <div class="bar-track">
+                <div class="bar-fill"></div>
+              </div><em>70%</em>
+            </div>
+            <div class="skill-bar-item" data-pct="65"><span>Linux</span>
+              <div class="bar-track">
+                <div class="bar-fill"></div>
+              </div><em>65%</em>
+            </div>
+          </div>
+          <div class="skill-tab hidden" id="tab-ai">
+            <div class="skill-bar-item" data-pct="70"><span>Python (ML)</span>
+              <div class="bar-track">
+                <div class="bar-fill"></div>
+              </div><em>70%</em>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ ACHIEVEMENTS ░░ -->
+  <section class="section achieve-section" id="achievements">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Milestones</p>
+        <h2 class="section-title">Achievements &amp; <em>Projects</em></h2>
+      </div>
+      <div class="two-col">
+
+        <div class="achieve-list reveal">
+          <div class="achieve-item active" data-id="0">
+            <div class="achieve-num">01</div>
+            <div>
+              <h4>E-Commerce product page</h4>
+              <p>Design a layout displaying product details and option to add items to a cart.</p>
+            </div>
+          </div>
+          <div class="achieve-item" data-id="1">
+            <div class="achieve-num">02</div>
+            <div>
+              <h4>Blogging platform</h4>
+              <p>Users Create,edit and publish blog posts.</p>
+            </div>
+          </div>
+          <div class="achieve-item" data-id="2">
+            <div class="achieve-num">03</div>
+            <div>
+              <h4>IBM Profesional Certificate</h4>
+              <p>Getting started with artificial </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="achieve-cards reveal reveal-delay-1">
+        <div class="achieve-card" id="card-0">
+          <div class="card-tag">Project</div>
+          <h3>E-Commerce product page</h3>
+          <p>Built a complete online shopping platform with HTML, CSS and Basic understanding of e-commerce concept.</p>
+          <div class="card-tech"><span>HTML</span><span>CSS</span></div>
+          <a href="#" class="card-link">View Project →</a>
+        </div>
+        <div class="achieve-card hidden" id="card-1">
+          <div class="card-tag">platform</div>
+          <h3>Blogging platform</h3>
+          <p>Consider incorporating a database system for storing and retrieving blog posts efficiently.</p>
+          <div class="card-tech"><span>HTML</span><span>CSS</span><span>Javascript</span><span>Database Management
+            </span></div>
+          <a href="#" class="card-link">View Project →</a>
+        </div>
+        <div class="achieve-card hidden" id="card-2">
+          <div class="card-tag">Certificate🏆</div>
+          <h3>IBM certificate</h3>
+          <p>Getting started with Artifical intelligence in 2026.</p>
+          <div class="card-tech"><span>Artificial intelligence</span><span>python</span><span>SQL</span></div>
+          <a href="#" class="card-link">View Certificate →</a>
+        </div>
+      </div>
+
+    </div>
+    </div>
+  </section>
+
+  <!-- ░░ LEARNING ░░ -->
+  <section class="section learning-section" id="learning">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Currently Exploring</p>
+        <h2 class="section-title">What I'm <em>Learning</em></h2>
+      </div>
+      <div class="learning-grid">
+        <div class="learn-card reveal">
+          <div class="learn-icon">🧠</div>
+          <h4>Machine Learning</h4>
+          <p>Deep learning architectures, CNNs, RNNs, and model deployment with TensorFlow &amp; PyTorch.</p>
+          <div class="learn-progress">
+            <div class="learn-bar" style="--p:65%"></div>
+          </div>
+          <span class="learn-pct">70% through curriculum</span>
+        </div>
+        <div class="learn-card reveal reveal-delay-1">
+          <div class="learn-icon">☁️</div>
+          <h4>Cloud Architecture</h4>
+          <p>Microservices, serverless functions, Kubernetes orchestration and scalable system design.</p>
+          <div class="learn-progress">
+            <div class="learn-bar" style="--p:50%"></div>
+          </div>
+          <span class="learn-pct">80% through curriculum</span>
+        </div>
+        <div class="learn-card reveal reveal-delay-3">
+          <div class="learn-icon">📱</div>
+          <h4>React Native</h4>
+          <p>Cross-platform mobile development, native modules, animations and publishing to app stores.</p>
+          <div class="learn-progress">
+            <div class="learn-bar" style="--p:45%"></div>
+          </div>
+          <span class="learn-pct">45% through curriculum</span>
+        </div>
+        <div class="learn-card reveal">
+          <div class="learn-icon">🎨</div>
+          <h4>Generative AI</h4>
+          <p>Prompt engineering, fine-tuning LLMs, building AI-powered applications and creative tools.</p>
+          <div class="learn-progress">
+            <div class="learn-bar" style="--p:70%"></div>
+          </div>
+          <span class="learn-pct">70% through curriculum</span>
+        </div>
+        <div class="learn-card reveal reveal-delay-1">
+          <div class="learn-icon">🔒</div>
+          <h4>Cybersecurity</h4>
+          <p>Ethical hacking fundamentals, OWASP Top 10, penetration testing and secure coding practices.</p>
+          <div class="learn-progress">
+            <div class="learn-bar" style="--p:30%"></div>
+          </div>
+          <span class="learn-pct">30% through curriculum</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ CONTACT ░░ -->
+  <section class="section contact-section" id="contact">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Let's Connect</p>
+        <h2 class="section-title">Get in <em>Touch</em></h2>
+      </div>
+      <div class="two-col contact-grid">
+
+        <div class="contact-form-wrap reveal">
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Enter Name" autocomplete="off" />
+              <span class="form-error" id="nameError"></span>
+            </div>
+            <div class="form-group">
+              <label for="number">Contact Number</label>
+              <input type="tel" id="number" name="number" placeholder="Contact Number" required>
+              <span class="form-error" id="numberError"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="Enter Email" autocomplete="off" />
+              <span class="form-error" id="emailError"></span>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..."></textarea>
+              <span class="form-error" id="messageError"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <span class="btn-text">Send Message</span>
+              <span class="btn-success hidden">✓ Message Sent!</span>
+            </button>
+          </form>
+        </div>
+
+        <div class="contact-info reveal reveal-delay-1">
+          <h3>Let's build something<br /><em>extraordinary</em> together.</h3>
+          <p>Whether you have a project idea, want to collaborate, or just want to say hello — my inbox is always open.
+          </p>
+          <div class="contact-details">
+            <div class="contact-row">
+              <div class="cicon">📧</div>
+              <div>
+                <strong>Email</strong>
+                <a href="mailto:ashishkumarbhi21@gmail.com">Send Mail</a>
+              </div>
+            </div>
+            <div class="contact-row">
+              <div class="cicon">📱</div>
+              <div>
+                <strong>Phone</strong>
+                <a href="tel:9241727041" target="_blank">Call Now</a>
+              </div>
+            </div>
+            <div class="contact-row">
+              <div class="cicon">📍</div>
+              <div>
+                <strong>Location</strong>
+                <span>Noida, India</span>
+              </div>
+            </div>
+          </div>
+          <div class="contact-socials">
+            <a href="https://github.com/shikha9241/" target="_blank" aria-label="GitHub" class="social-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2C6.477 2 2 6.484 2 12.021c0 4.428 2.865 8.185 6.839 9.504.5.092.682-.217.682-.482 0-.237-.009-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.021C22 6.484 17.522 2 12 2z" />
+              </svg>
+            </a>
+            <a href="https://linkedin.com/shikha-kumari-04a1463b3?" target="_blank" aria-label="LinkedIn"
+              class="social-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+              </svg>
+            </a>
+            <a href="https://instagram.com" target="_blank" aria-label="Instagram" class="social-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+              </svg>
+            </a>
+            <a href="https://wa.me/9241727041" target="_blank" aria-label="WhatsApp" class="social-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ FOOTER ░░ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">Connect With Me<span class="logo-dot">.</span></div>
+      <div class="footer-socials">
+        <a href="https://github.com/shikha9241/" target="_blank" aria-label="GitHub" class="social-icon">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M12 2C6.477 2 2 6.484 2 12.021c0 4.428 2.865 8.185 6.839 9.504.5.092.682-.217.682-.482 0-.237-.009-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.021C22 6.484 17.522 2 12 2z" />
+          </svg>
+        </a>
+        <a href="https://linkedin.com/shikha-kumari-04a1463b3?" target="_blank" aria-label="LinkedIn"
+          class="social-icon">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+          </svg>
+        </a>
+        <a href="https://instagram.com" target="_blank" aria-label="Instagram" class="social-icon">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+          </svg>
+        </a>
+        <a href="https://wa.me/9241727041" target="_blank" aria-label="WhatsApp" class="social-icon">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z" />
+          </svg>
+        </a>
+      </div>
+      <p class="footer-copy">&copy; 2026 Designed & develop by shikha.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
